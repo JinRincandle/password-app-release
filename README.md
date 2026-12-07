@@ -1,10 +1,11 @@
-<div align="center">
+ <div align="center">
 
-<img src="./build/icon.png" alt="Password App Icon" width="108" height="108" />
+<img src="./assets/icon.png" alt="Password App Icon" width="108" height="108" />
 
 # Password App
 
-**A private, offline Liquid Glass password manager for Windows.**  
+**A private, offline Liquid Glass password manager for Windows.**
+
 Store credentials locally, audit vault health, and generate strong passwords — with zero cloud accounts or subscriptions.
 
 <p>
@@ -14,7 +15,7 @@ Store credentials locally, audit vault health, and generate strong passwords —
 </p>
 
 <p>
-  <a href="https://github.com/JinRincandle/password-app/releases/latest/download/Password.App.Setup.1.0.0.exe">
+  <a href="https://github.com/JinRincandle/password-app-release/releases/latest/download/Password.App.Setup.1.0.0.exe">
     <img src="https://img.shields.io/badge/Download_for_Windows-Password_App_Setup_1.0.0.exe_(88_MB)-7C3AED?style=for-the-badge&logo=windows11&logoColor=white" alt="Download Password App for Windows" />
   </a>
 </p>
@@ -42,14 +43,18 @@ Store credentials locally, audit vault health, and generate strong passwords —
 
 ## Quick Installation (Windows 10 / 11)
 
-1. **Download the installer:**  
-   👉 **[Download Password App Setup 1.0.0.exe (Windows 64-bit)](https://github.com/JinRincandle/password-app/releases/latest/download/Password.App.Setup.1.0.0.exe)**  
-   *(Or open the [Releases page](https://github.com/JinRincandle/password-app/releases/latest) and click `Password.App.Setup.1.0.0.exe` under **Assets** at the bottom.)*
+1. **Download the installer:**
+
+   👉 **[Download Password App Setup 1.0.0.exe (Windows 64-bit)](https://github.com/JinRincandle/password-app-release/releases/latest/download/Password.App.Setup.1.0.0.exe)**
+
+   Alternatively, visit the [Latest Release](https://github.com/JinRincandle/password-app-release/releases/latest) and download `Password.App.Setup.1.0.0.exe` from the Assets section.
+
 2. Double-click the downloaded `.exe` file and follow the guided setup wizard.
+
 3. Launch **Password App** from your **Desktop** or **Start Menu** — nothing else required.
 
 > [!NOTE]
-> **Windows SmartScreen Notice:** Because this personal desktop app is not signed with a paid commercial certificate, Windows Defender SmartScreen may display *"Windows protected your PC"* on first launch. Click **More info** → **Run anyway** to install safely.
+> **Windows SmartScreen Notice:** Because this personal desktop app is not signed with a paid commercial certificate, Windows Defender SmartScreen may display "Windows protected your PC" on first launch. Click **More info → Run anyway** to install safely.
 
 ---
 
@@ -66,10 +71,38 @@ Store credentials locally, audit vault health, and generate strong passwords —
 <details>
 <summary><b>For Developers: Building From Source</b></summary>
 
+### Requirements
+
+- Node.js
+- npm
+- Windows 10/11 (for building the Windows installer)
+
+### Installation
+
 ```powershell
 npm install
-npm start       # Launch Password App in dev mode
-npm run build   # Build Windows installer into dist/
 ```
 
+### Run in Development Mode
+
+```powershell
+npm start
+```
+
+### Build Windows Installer
+
+```powershell
+npm run build
+```
+
+The generated Windows installer should be available in the `dist/` directory, depending on your build configuration.
+
 </details>
+
+---
+
+<div align="center">
+
+**Password App — Your passwords. Your device. Your privacy.**
+
+</div>
